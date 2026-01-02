@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MED CARE</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Intro Section -->
+<section class="intro">
+  <h1>💊 Welcome to MedCare Side Effect Checker</h1>
+  <p>Understand whether a medicine's side effect is normal, requires monitoring, or needs immediate pharmacist attention.</p>
+  <div class="tiles">
+    <div class="tile">
+      <i class="fa-solid fa-check-circle fa-2xl"></i>
+      <h3>Safe & Evidence-Based</h3>
+      <p>Only uses documented side effects from verified references.</p>
+    </div>
+    <div class="tile">
+      <i class="fa-solid fa-eye fa-2xl"></i>
+      <h3>Monitor Symptoms</h3>
+      <p>Flags side effects that require careful observation.</p>
+    </div>
+    <div class="tile">
+      <i class="fa-solid fa-triangle-exclamation fa-2xl"></i>
+      <h3>Immediate Action</h3>
+      <p>Alerts you when symptoms require urgent pharmacist consultation.</p>
+    </div>
+  </div>
+  <p class="start-text">Scroll down to start checking your medication.</p>
+</section>
+
+<!-- Checker Section -->
+<section class="checker">
+  <h2>Check Your Medicine Side Effects</h2>
+  <div class="app">
+    <select id="drugSelect">
+      <option value="">Search or select drug</option>
+    </select>
+
+    <select id="symptomSelect" disabled>
+      <option value="">Select symptom</option>
+    </select>
+
+    <button id="checkBtn" disabled>Check</button>
+  </div>
+</section>
+
+<!-- Receipt (hidden by default) -->
+<div id="receipt" class="hidden">
+  <h3>💊 Clinical Side Effect Report</h3>
+  <p><strong>Medicine:</strong> <span id="drugNameDisplay"></span></p>
+  <p><strong>Symptom:</strong> <span id="symptomDisplay"></span></p>
+  <p><strong>Assessment:</strong> <span id="resultText"></span></p>
+  <button id="okBtn">OK</button>
+</div>
+
+<!-- Reference Note -->
+<div class="reference-note">
+  <p>
+    <strong>Note:</strong> Side-effect information displayed in this tool is based on documented adverse drug reactions from standard pharmaceutical references, including official product information, WHO drug monographs, and recognized clinical drug references.<br>
+    This tool does not diagnose disease or replace professional judgment. Patients are advised to consult a pharmacist immediately for severe or concerning symptoms.
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

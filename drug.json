@@ -1,0 +1,148 @@
+{
+  "drugs": [
+    {
+      "name": "Amoxicillin",
+      "side_effects": [
+        {"symptom":"Mild diarrhea","action":"NORMAL"},
+        {"symptom":"Skin rash","action":"MONITOR"},
+        {"symptom":"Difficulty breathing","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Ibuprofen",
+      "side_effects": [
+        {"symptom":"Mild stomach pain","action":"MONITOR"},
+        {"symptom":"Black stools","action":"SEE_PHARMACIST_IMMEDIATELY"},
+        {"symptom":"Headache","action":"NORMAL"}
+      ]
+    },
+    {
+      "name": "Metformin",
+      "side_effects": [
+        {"symptom":"Mild diarrhea","action":"NORMAL"},
+        {"symptom":"Nausea","action":"MONITOR"},
+        {"symptom":"Severe vomiting","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Paracetamol",
+      "side_effects": [
+        {"symptom":"Mild nausea","action":"NORMAL"},
+        {"symptom":"Rash","action":"MONITOR"},
+        {"symptom":"Liver pain or yellowing","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Aspirin",
+      "side_effects": [
+        {"symptom":"Mild stomach upset","action":"NORMAL"},
+        {"symptom":"Bleeding gums","action":"MONITOR"},
+        {"symptom":"Severe allergic reaction","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Ciprofloxacin",
+      "side_effects": [
+        {"symptom":"Mild nausea","action":"NORMAL"},
+        {"symptom":"Tendon pain","action":"MONITOR"},
+        {"symptom":"Severe allergic reaction","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Lisinopril",
+      "side_effects": [
+        {"symptom":"Mild dizziness","action":"NORMAL"},
+        {"symptom":"Persistent cough","action":"MONITOR"},
+        {"symptom":"Swelling of face or lips","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Atorvastatin",
+      "side_effects": [
+        {"symptom":"Muscle aches","action":"MONITOR"},
+        {"symptom":"Mild nausea","action":"NORMAL"},
+        {"symptom":"Severe muscle pain or weakness","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Amlodipine",
+      "side_effects": [
+        {"symptom":"Mild swelling of ankles","action":"NORMAL"},
+        {"symptom":"Flushing","action":"MONITOR"},
+        {"symptom":"Severe dizziness or fainting","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Prednisone",
+      "side_effects": [
+        {"symptom":"Increased appetite","action":"NORMAL"},
+        {"symptom":"Mood changes","action":"MONITOR"},
+        {"symptom":"Severe allergic reaction","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Omeprazole",
+      "side_effects": [
+        {"symptom":"Mild stomach discomfort","action":"NORMAL"},
+        {"symptom":"Headache","action":"MONITOR"},
+        {"symptom":"Severe allergic reaction","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Cetirizine",
+      "side_effects": [
+        {"symptom":"Mild drowsiness","action":"NORMAL"},
+        {"symptom":"Dry mouth","action":"MONITOR"},
+        {"symptom":"Swelling of face or lips","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Metoprolol",
+      "side_effects": [
+        {"symptom":"Mild fatigue","action":"NORMAL"},
+        {"symptom":"Slow heart rate","action":"MONITOR"},
+        {"symptom":"Shortness of breath or fainting","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Azithromycin",
+      "side_effects": [
+        {"symptom":"Mild diarrhea","action":"NORMAL"},
+        {"symptom":"Rash","action":"MONITOR"},
+        {"symptom":"Severe allergic reaction","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide",
+      "side_effects": [
+        {"symptom":"Increased urination","action":"NORMAL"},
+        {"symptom":"Dizziness","action":"MONITOR"},
+        {"symptom":"Severe dehydration or fainting","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Warfarin",
+      "side_effects": [
+        {"symptom":"Mild bruising","action":"NORMAL"},
+        {"symptom":"Nosebleeds","action":"MONITOR"},
+        {"symptom":"Severe bleeding","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Amoxicillin/Clavulanate",
+      "side_effects": [
+        {"symptom":"Mild diarrhea","action":"NORMAL"},
+        {"symptom":"Rash","action":"MONITOR"},
+        {"symptom":"Difficulty breathing","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    },
+    {
+      "name": "Tramadol",
+      "side_effects": [
+        {"symptom":"Dizziness or mild nausea","action":"NORMAL"},
+        {"symptom":"Constipation","action":"MONITOR"},
+        {"symptom":"Severe drowsiness or respiratory depression","action":"SEE_PHARMACIST_IMMEDIATELY"}
+      ]
+    }
+  ]
+}
